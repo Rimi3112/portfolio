@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Rimi Kumari, Software Developer with skills in JavaScript, Python, C, Java, IoT, and Data Analytics.">
+  <title>Rimi Kumari - Software Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="bg-animation">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">RK<span>.</span></a>
+      <div class="nav-links">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Education</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="resume.pdf" target="_blank" class="nav-link highlight" style="font-weight: 700;"><i class="fas fa-file-pdf"></i> Resume</a>
+      </div>
+      <div class="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Navigation Mobile Menu Overlay -->
+  <div class="mobile-menu">
+    <div class="close-btn"><i class="fas fa-times"></i></div>
+    <div class="mobile-nav-links">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">Skills</a>
+      <a href="#experience" class="mobile-link">Education</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#certifications" class="mobile-link">Certifications</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="resume.pdf" target="_blank" class="mobile-link highlight"><i class="fas fa-file-pdf"></i> Resume</a>
+    </div>
+  </div>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content observe fade-up">
+        <span class="greeting">Hi there, I'm</span>
+        <h1 class="glitch" data-text="Rimi Kumari">Rimi Kumari</h1>
+        <h2 class="role">Software Developer <br><span class="highlight">& Creative Thinker.</span></h2>
+        <p class="hero-desc">B.Tech CSE student at Lovely Professional University. Passionate about building interactive, scalable, and impactful solutions ranging from Web Apps to IoT and Data Analytics.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image observe fade-left">
+        <div class="img-wrapper">
+          <div class="img-placeholder">
+            <i class="fas fa-user-astronaut"></i>
+          </div>
+          <div class="orbit">
+             <div class="tech-icon"><i class="fab fa-js"></i></div>
+             <div class="tech-icon"><i class="fab fa-python"></i></div>
+             <div class="tech-icon"><i class="fab fa-java"></i></div>
+             <div class="tech-icon"><i class="fas fa-database"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="section-heading observe fade-up">
+        <h2>About & Skills</h2>
+        <div class="underline"></div>
+      </div>
+      <div class="about-container">
+        <div class="about-image-wrapper observe fade-right">
+          <div class="img-box hover-lift">
+            <img src="rimi_pic.png" alt="Rimi Kumari" class="about-img">
+            <div class="img-backdrop"></div>
+          </div>
+        </div>
+        
+        <div class="about-content observe fade-left">
+          <div class="about-text">
+            <h3>The Toolkit</h3>
+            <p>I am a versatile developer with a strong foundation in <span class="highlight">Data Structures and Algorithms</span>. I thrive on solving complex backend logic and delivering smooth, data-driven interfaces. Constantly adapting and learning.</p>
+            <div class="soft-skills mb-4">
+              <span class="badge badge-soft">Problem-Solving</span>
+              <span class="badge badge-soft">Team Player</span>
+              <span class="badge badge-soft">Adaptability</span>
+            </div>
+          </div>
+          
+          <div class="skills-grid mt-4">
+            <div class="skill-category glass-card">
+            <h4><i class="fas fa-code"></i> Languages</h4>
+            <div class="skill-tags">
+              <span class="badge">JavaScript</span>
+              <span class="badge">C / C++</span>
+              <span class="badge">Python</span>
+              <span class="badge">Java</span>
+              <span class="badge">DSA</span>
+            </div>
+          </div>
+          <div class="skill-category glass-card mt-4">
+            <h4><i class="fas fa-tools"></i> Tools & Platforms</h4>
+            <div class="skill-tags">
+              <span class="badge bg-secondary">MySQL</span>
+              <span class="badge bg-secondary">MongoDB</span>
+              <span class="badge bg-secondary">Git</span>
+              <span class="badge bg-secondary">psutil</span>
+              <span class="badge bg-secondary">Arduino</span>
+              <span class="badge bg-secondary">Power BI</span>
+              <span class="badge bg-secondary">Excel</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section id="experience" class="timeline-section alt-bg">
+      <div class="section-heading observe fade-up">
+        <h2>Education & Activities</h2>
+        <div class="underline"></div>
+      </div>
+      
+      <div class="timeline-container observe fade-up">
+        <h3><i class="fas fa-graduation-cap highlight-icon"></i> Education</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card hover-glow">
+              <h4>Lovely Professional University</h4>
+              <p class="timeline-date">Aug '23 – Present | Phagwara, Punjab</p>
+              <p class="timeline-desc">Bachelor of Technology, Computer Science and Engineering</p>
+              <div class="cgpa">CGPA: 8.64</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card hover-glow">
+              <h4>Army Public School</h4>
+              <p class="timeline-date">Apr '21 – Mar '22 | Cantt, Lucknow</p>
+              <p class="timeline-desc">Intermediate</p>
+              <div class="cgpa">Percentage: 70.4%</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card hover-glow">
+              <h4>Army Public School</h4>
+              <p class="timeline-date">Apr '19 – Mar '20 | Dhanbad, Jharkhand</p>
+              <p class="timeline-desc">Matriculation</p>
+              <div class="cgpa">Percentage: 84.4%</div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="mt-5"><i class="fas fa-users highlight-icon"></i> Extracurriculars</h3>
+        <div class="activities-grid">
+           <div class="activity-card glass-card hover-lift">
+              <i class="fas fa-robot text-gradient"></i>
+              <h5>Conversational AI in Action</h5>
+              <p>Workshop <br> <small>Oct '25</small></p>
+           </div>
+           <div class="activity-card glass-card hover-lift delay-1">
+              <i class="fas fa-chart-pie text-gradient"></i>
+              <h5>Data Science Workshop</h5>
+              <p>Workshop <br> <small>Sep '25</small></p>
+           </div>
+           <div class="activity-card glass-card hover-lift delay-2">
+              <i class="fas fa-microchip text-gradient"></i>
+              <h5>IBM Technology Session</h5>
+              <p>Session <br> <small>Oct '24</small></p>
+           </div>
+           <div class="activity-card glass-card hover-lift delay-3">
+              <i class="fas fa-laptop-code text-gradient"></i>
+              <h5>Core4 Solutions</h5>
+              <p>Technical Workshop <br> <small>Sep '24</small></p>
+           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+      <div class="section-heading observe fade-up">
+        <h2>Featured Projects</h2>
+        <div class="underline"></div>
+      </div>
+      
+      <div class="projects-grid">
+        <div class="project-card glass-card observe fade-up tilt-effect">
+          <div class="project-img-placeholder power-bi-bg">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <div class="project-info">
+            <div class="project-header">
+              <h3>E-commerce Sales Dashboard</h3>
+              <span class="project-date">Jul '24</span>
+            </div>
+            <p class="project-desc">
+              End-to-end dashboard to analyze e-commerce sales and product performance. Utilized Power Query for data shaping. Designed interactive charts, drill-through pages, and custom tooltips for deep insights. Highlighted top products, profitable categories, and region-wise performance.
+            </p>
+            <div class="project-tech">
+              <span>Power BI</span>
+              <span>Power Query</span>
+              <span>Data Modeling</span>
+              <span>Excel</span>
+            </div>
+            <div class="project-links">
+                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Dashboard Views</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card observe fade-up delay-1 tilt-effect">
+          <div class="project-img-placeholder arduino-bg">
+            <i class="fas fa-trash"></i>
+          </div>
+          <div class="project-info">
+            <div class="project-header">
+              <h3>Smart Dustbin (IoT)</h3>
+              <span class="project-date">Dec '23</span>
+            </div>
+            <p class="project-desc">
+              Designed and implemented a smart dustbin that detects user proximity and opens automatically. Used an ultrasonic sensor to measure distance and trigger the servo motor via Arduino handling input/output signals.
+            </p>
+            <div class="project-tech">
+              <span>Arduino Uno</span>
+              <span>Ultrasonic Sensor</span>
+              <span>Servo Motor</span>
+              <span>Embedded C</span>
+            </div>
+            <div class="project-links">
+                <a href="#" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="certifications-section alt-bg">
+      <div class="section-heading observe fade-up">
+        <h2>Certifications & Achievements</h2>
+        <div class="underline"></div>
+      </div>
+      
+      <div class="certs-container observe fade-up">
+        <div class="achievement-card glass-card hover-glow glow-pulse">
+           <div class="achievement-icon">
+             <i class="fas fa-trophy"></i>
+           </div>
+           <div class="achievement-content">
+             <h4>Certification & Continuous Learning</h4>
+             <p>Earned industry-recognized certifications in <span class="highlight">RDBMS</span>, <span class="highlight">Big Data Architecture</span>, and <span class="highlight">Business Intelligence</span> from <strong>IBM Developer Skills Network</strong>.</p>
+           </div>
+        </div>
+
+        <div class="certs-list glass-card mt-5">
+          <div class="cert-item hover-scale">
+            <i class="fas fa-certificate tech-icon-small"></i> <div class="cert-text"><span>TechA Python Developer Certification</span> <span class="cert-date">May '24</span></div>
+          </div>
+          <div class="cert-item hover-scale">
+            <i class="fas fa-certificate tech-icon-small"></i> <div class="cert-text"><span>ChatGPT Made Easy: AI Essentials for Beginners</span> <span class="cert-date">Apr '24</span></div>
+          </div>
+          <div class="cert-item hover-scale">
+            <i class="fas fa-certificate tech-icon-small"></i> <div class="cert-text"><span>Master Generative AI & Generative AI tools (ChatGPT & more)</span> <span class="cert-date">Mar '23</span></div>
+          </div>
+          <div class="cert-item hover-scale">
+            <i class="fas fa-certificate tech-icon-small"></i> <div class="cert-text"><span>Modern JavaScript From The Beginning | Infosys springboard</span> <span class="cert-date">Mar '23</span></div>
+          </div>
+          <div class="cert-item hover-scale">
+             <i class="fas fa-certificate tech-icon-small"></i> <div class="cert-text"><span>RDBMS | IBM Developer Skills Network</span> <span class="cert-date">Apr '24</span></div>
+          </div>
+          <div class="cert-item hover-scale">
+             <i class="fas fa-certificate tech-icon-small"></i> <div class="cert-text"><span>Unraveling basic python towards ML/AI | CSE paathsaala</span> <span class="cert-date">Mar '23</span></div>
+          </div>
+          <div class="cert-item hover-scale">
+             <i class="fas fa-certificate tech-icon-small"></i> <div class="cert-text"><span>DSA with C++ | Cipher Schools</span> <span class="cert-date">Mar '23</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="contact-wrapper glass-card observe fade-inner">
+        <div class="section-heading">
+          <h2>Get In Touch</h2>
+          <p>Looking for an intern, a developer, or just want to chat? I'd love to hear from you!</p>
+        </div>
+        
+        <div class="contact-info">
+          <a href="mailto:rimik9554@gmail.com" class="contact-card hover-lift">
+            <div class="contact-icon email-icon"><i class="fas fa-envelope"></i></div>
+            <h4>Email</h4>
+            <p>rimik9554@gmail.com</p>
+          </a>
+          <a href="tel:+918604668745" class="contact-card hover-lift">
+            <div class="contact-icon phone-icon"><i class="fas fa-phone-alt"></i></div>
+            <h4>Phone</h4>
+            <p>+91 8604668745</p>
+          </a>
+          <a href="https://www.linkedin.com/in/rimi-kumari-857568284" target="_blank" class="contact-card hover-lift">
+            <div class="contact-icon linkedin-icon"><i class="fab fa-linkedin-in"></i></div>
+            <h4>LinkedIn</h4>
+            <p>/in/rimi-kumari</p>
+          </a>
+          <a href="https://github.com/Rimi3112" target="_blank" class="contact-card hover-lift">
+            <div class="contact-icon github-icon"><i class="fab fa-github"></i></div>
+            <h4>GitHub</h4>
+            <p>@Rimi3112</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <a href="#home" class="logo">RK<span>.</span></a>
+      <p>Building the future with code.</p>
+      <ul class="footer-socials">
+        <li><a href="mailto:rimik9554@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a></li>
+        <li><a href="https://github.com/Rimi3112" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+        <li><a href="https://www.linkedin.com/in/rimi-kumari-857568284" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+      </ul>
+      <p class="copyright">&copy; 2026 Rimi Kumari. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
